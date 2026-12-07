@@ -1,0 +1,51 @@
+{
+  "empty_post_veto_case": {
+    "query_id": "Q-DEGRADED-EMPTY",
+    "query_text": "毒死蜱 韭菜 根蛆",
+    "crop": "leek",
+    "province": "Shandong",
+    "climate_zone": "greenhouse",
+    "days_to_harvest": 2,
+    "target_chem": "chlorpyrifos-480",
+    "top_k": 5
+  },
+  "extreme_logit_case": {
+    "logits": [512.0, -512.0, 498.5, 0.0, -499.0],
+    "constant_scores": [100000.0, 100000.0, 100000.0, 100000.0],
+    "offset_scores": [100000.0001, 100000.0002, 100000.0003, 100000.0004]
+  },
+  "shuffled_alias_pairs": [
+    ["阿维菌素1.8%EC", "1.8% Abamectin EC"],
+    ["abamectin-18g/L", "aver-1.8-ec"],
+    ["1.8% Abamectin EC", "abamectin-18g/L"]
+  ],
+  "conflicting_rules": [
+    {
+      "rule_id": "PHI-WIN-901",
+      "scope": "phi_window",
+      "active_ingredient": "imidacloprid",
+      "banned_crops": [],
+      "provinces": ["*"],
+      "min_phi_days": 14,
+      "reason": "PHI 14 days"
+    },
+    {
+      "rule_id": "NAT-BAN-900",
+      "scope": "national",
+      "active_ingredient": "imidacloprid",
+      "banned_crops": ["tea"],
+      "provinces": ["*"],
+      "min_phi_days": 999,
+      "reason": "National ban on tea"
+    },
+    {
+      "rule_id": "PROV-BAN-902",
+      "scope": "provincial",
+      "active_ingredient": "imidacloprid",
+      "banned_crops": ["tea"],
+      "provinces": ["Zhejiang"],
+      "min_phi_days": 30,
+      "reason": "Zhejiang tea restriction"
+    }
+  ]
+}

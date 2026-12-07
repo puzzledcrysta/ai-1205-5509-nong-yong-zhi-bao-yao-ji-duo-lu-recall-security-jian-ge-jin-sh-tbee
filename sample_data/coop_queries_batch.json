@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "Q-AG-01",
+    "query_text": "大棚番茄 晚疫病 叶片水渍褐斑 azoxystrobin-25sc",
+    "crop": "tomato",
+    "province": "Shandong",
+    "climate_zone": "greenhouse",
+    "days_to_harvest": 10,
+    "target_chem": "azoxystrobin-25sc",
+    "top_k": 5
+  },
+  {
+    "query_id": "Q-AG-02",
+    "query_text": "露地生菜 蚜虫 嫩梢卷缩 毒死蜱 甲维盐",
+    "crop": "leafy_greens",
+    "province": "Shandong",
+    "climate_zone": "greenhouse",
+    "days_to_harvest": 6,
+    "target_chem": "emamectin_benzoate_5",
+    "top_k": 5
+  },
+  {
+    "query_id": "Q-AG-03",
+    "query_text": "果园苹果 红蜘蛛 叶背细密蛛丝 阿维菌素1.8%EC",
+    "crop": "apple",
+    "province": "Shaanxi",
+    "climate_zone": "temperate_orchard",
+    "days_to_harvest": 20,
+    "target_chem": "1.8% Abamectin EC",
+    "top_k": 5
+  },
+  {
+    "query_id": "Q-AG-04",
+    "query_text": "水稻 稻纵卷叶螟 枯心苗 康宽",
+    "crop": "rice",
+    "province": "Hunan",
+    "climate_zone": "subtropical_paddy",
+    "days_to_harvest": 15,
+    "target_chem": "氯虫苯甲酰胺200g/L",
+    "top_k": 5
+  }
+]

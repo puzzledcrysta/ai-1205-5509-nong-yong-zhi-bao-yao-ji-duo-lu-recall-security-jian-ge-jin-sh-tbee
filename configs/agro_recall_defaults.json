@@ -1,0 +1,60 @@
+{
+  "service_name": "pesticide_agri_recall",
+  "bm25": {
+    "k1": 1.45,
+    "b": 0.72
+  },
+  "rrf_k": 60,
+  "channel_weights": {
+    "pest_symptom": 0.42,
+    "active_chem": 0.36,
+    "crop_zone": 0.22
+  },
+  "calibration": {
+    "variance_eps": 1e-12,
+    "temperature": 1.15
+  },
+  "ips": {
+    "propensity_clip_min": 0.08,
+    "position_decay_alpha": 0.65,
+    "boost_weight": 0.35
+  },
+  "default_ban_rules": [
+    {
+      "rule_id": "NAT-BAN-001",
+      "scope": "national",
+      "active_ingredient": "chlorpyrifos",
+      "banned_crops": ["leafy_greens", "scallion", "leek", "celery", "cucumber", "tomato"],
+      "provinces": ["*"],
+      "min_phi_days": 999,
+      "reason": "National restriction on chlorpyrifos for leafy/fresh vegetables"
+    },
+    {
+      "rule_id": "PROV-BAN-002",
+      "scope": "provincial",
+      "active_ingredient": "imidacloprid",
+      "banned_crops": ["tea", "mulberry"],
+      "provinces": ["Zhejiang", "Fujian", "Sichuan"],
+      "min_phi_days": 21,
+      "reason": "Provincial pollinator and tea-residue control"
+    },
+    {
+      "rule_id": "PHI-WIN-003",
+      "scope": "phi_window",
+      "active_ingredient": "abamectin",
+      "banned_crops": [],
+      "provinces": ["*"],
+      "min_phi_days": 14,
+      "reason": "Pre-harvest interval floor for abamectin formulations"
+    },
+    {
+      "rule_id": "PHI-WIN-004",
+      "scope": "phi_window",
+      "active_ingredient": "azoxystrobin",
+      "banned_crops": ["apple"],
+      "provinces": ["Shandong", "Shaanxi"],
+      "min_phi_days": 10,
+      "reason": "Orchard phytotoxicity and harvest residue window"
+    }
+  ]
+}
